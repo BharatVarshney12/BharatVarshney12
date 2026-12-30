@@ -51,7 +51,7 @@
 <li>Prompt-versioning regression suites and guardrail tests for bias, toxicity and prompt injection</li>
 <li>End-to-end RAG and Milvus search validation, with Phoenix tracing</li>
 </ul>
-<p><img src="https://img.shields.io/badge/RAG-6F42C1?style=flat-square" alt="RAG"/> <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white" alt="Milvus"/> <img src="https://img.shields.io/badge/Phoenix-F26B1D?style=flat-square" alt="Phoenix"/></p>
+<p><img src="https://img.shields.io/badge/RAG-6F42C1?style=flat-square" alt="RAG"/> <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white" alt="Milvus"/> <img src="https://img.shields.io/badge/Phoenix-F26B1D?style=flat-square" alt="Phoenix"/> <img src="https://img.shields.io/badge/Hybrid%20Search-534AB7?style=flat-square" alt="Hybrid Search"/> <img src="https://img.shields.io/badge/Dense%20Vector%20Search-534AB7?style=flat-square" alt="Dense Vector Search"/> <img src="https://img.shields.io/badge/Golden%20Datasets-534AB7?style=flat-square" alt="Golden Datasets"/> <img src="https://img.shields.io/badge/Prompt%20Testing-534AB7?style=flat-square" alt="Prompt Testing"/> <img src="https://img.shields.io/badge/Guardrail%20Testing-534AB7?style=flat-square" alt="Guardrail Testing"/> <img src="https://img.shields.io/badge/Hallucination%20Detection-534AB7?style=flat-square" alt="Hallucination Detection"/> <img src="https://img.shields.io/badge/Mutation%20Testing-534AB7?style=flat-square" alt="Mutation Testing"/> <img src="https://img.shields.io/badge/API%20Testing-534AB7?style=flat-square" alt="API Testing"/> <img src="https://img.shields.io/badge/Contract%20Testing-534AB7?style=flat-square" alt="Contract Testing"/> <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=white" alt="Swagger"/> <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite"/> <img src="https://img.shields.io/badge/ELK-534AB7?style=flat-square" alt="ELK"/> <img src="https://img.shields.io/badge/CI%2FCD-534AB7?style=flat-square" alt="CI/CD"/> <img src="https://img.shields.io/badge/Miro-534AB7?style=flat-square" alt="Miro"/></p>
 </details>
 <details>
 <summary><b>Healthcare AI Testing (HIPAA)</b></summary>
@@ -60,7 +60,7 @@
 <li>Retrieval accuracy, session isolation and cache behaviour checks for patient data privacy</li>
 <li>Testing of serverless workflows and S3 ingestion pipelines</li>
 </ul>
-<p><img src="https://img.shields.io/badge/RAG-6F42C1?style=flat-square" alt="RAG"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS"/></p>
+<p><img src="https://img.shields.io/badge/LLM%20Testing-534AB7?style=flat-square" alt="LLM Testing"/> <img src="https://img.shields.io/badge/RAG-6F42C1?style=flat-square" alt="RAG"/> <img src="https://img.shields.io/badge/Hallucination%20Detection-534AB7?style=flat-square" alt="Hallucination Detection"/> <img src="https://img.shields.io/badge/Prompt%20Drift%20Analysis-534AB7?style=flat-square" alt="Prompt Drift Analysis"/> <img src="https://img.shields.io/badge/Regression%20Testing-534AB7?style=flat-square" alt="Regression Testing"/> <img src="https://img.shields.io/badge/HIPAA%20Compliance-534AB7?style=flat-square" alt="HIPAA Compliance"/> <img src="https://img.shields.io/badge/Session%20Isolation-534AB7?style=flat-square" alt="Session Isolation"/> <img src="https://img.shields.io/badge/Cache%20Validation-534AB7?style=flat-square" alt="Cache Validation"/> <img src="https://img.shields.io/badge/Serverless%20Testing-534AB7?style=flat-square" alt="Serverless Testing"/> <img src="https://img.shields.io/badge/AWS%20S3-534AB7?style=flat-square" alt="AWS S3"/> <img src="https://img.shields.io/badge/Data%20Validation-534AB7?style=flat-square" alt="Data Validation"/> <img src="https://img.shields.io/badge/Batch%20Processing-534AB7?style=flat-square" alt="Batch Processing"/></p>
 </details>
 <details>
 <summary><b>One Step Checkout Payment Gateway (Tolexo)</b></summary>
@@ -68,7 +68,7 @@
 <li>End-to-end payment flow testing across cards, net banking, wallets and UPI</li>
 <li>API, load, retry and failover testing</li>
 </ul>
-<p><img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/> <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=white" alt="Swagger"/> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"/></p>
+<p><img src="https://img.shields.io/badge/API%20Testing-534AB7?style=flat-square" alt="API Testing"/> <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/> <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=white" alt="Swagger"/> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"/> <img src="https://img.shields.io/badge/Load%20Testing-534AB7?style=flat-square" alt="Load Testing"/> <img src="https://img.shields.io/badge/Stress%20Testing-534AB7?style=flat-square" alt="Stress Testing"/> <img src="https://img.shields.io/badge/Cross-Device%20Testing-534AB7?style=flat-square" alt="Cross-Device Testing"/> <img src="https://img.shields.io/badge/Retry%20and%20Failover%20Testing-534AB7?style=flat-square" alt="Retry and Failover Testing"/> <img src="https://img.shields.io/badge/Database%20Validation-534AB7?style=flat-square" alt="Database Validation"/> <img src="https://img.shields.io/badge/Payment%20Gateways-534AB7?style=flat-square" alt="Payment Gateways"/></p>
 </details>
 <details>
 <summary><b>Java Test Automation Framework</b></summary>
@@ -76,48 +76,49 @@
 <li>Cut testing effort by 60% and testing time by 40%</li>
 <li>Reduced flaky tests by 70%, with automatic re-runs of failed tests</li>
 </ul>
-<p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium"/> <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/> <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square" alt="SonarQube"/></p>
+<p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/Maven-534AB7?style=flat-square" alt="Maven"/> <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium"/> <img src="https://img.shields.io/badge/REST%20Assured-3E8E41?style=flat-square" alt="REST Assured"/> <img src="https://img.shields.io/badge/TestNG-534AB7?style=flat-square" alt="TestNG"/> <img src="https://img.shields.io/badge/Page%20Object%20Model-534AB7?style=flat-square" alt="Page Object Model"/> <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/> <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square" alt="SonarQube"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/></p>
 </details>
 <details>
 <summary><b>Agentic QA Workflows and AI QA Validation Suite</b></summary>
 <ul>
 <li>Automated failure analysis and verification, adopted across teams</li>
 </ul>
-<p><img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/></p>
+<p><img src="https://img.shields.io/badge/Agentic%20AI-534AB7?style=flat-square" alt="Agentic AI"/> <img src="https://img.shields.io/badge/Claude-534AB7?style=flat-square" alt="Claude"/> <img src="https://img.shields.io/badge/Cursor-534AB7?style=flat-square" alt="Cursor"/> <img src="https://img.shields.io/badge/GitHub%20Copilot-534AB7?style=flat-square" alt="GitHub Copilot"/> <img src="https://img.shields.io/badge/Failure%20Analysis-534AB7?style=flat-square" alt="Failure Analysis"/></p>
 </details>
 <details>
 <summary><b>QA Automation with MCP and GenAI</b></summary>
 <ul>
 <li>Automated test data generation, summarization and defect analysis</li>
 </ul>
-<p><img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/></p>
+<p><img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/> <img src="https://img.shields.io/badge/GenAI-534AB7?style=flat-square" alt="GenAI"/> <img src="https://img.shields.io/badge/Prompt%20Engineering-534AB7?style=flat-square" alt="Prompt Engineering"/> <img src="https://img.shields.io/badge/Test%20Data%20Generation-534AB7?style=flat-square" alt="Test Data Generation"/> <img src="https://img.shields.io/badge/Defect%20Analysis-534AB7?style=flat-square" alt="Defect Analysis"/></p>
 </details>
 <details>
 <summary><b>RAG Chatbot for QA Support</b></summary>
 <ul>
 <li>Contextual QA support built on vector databases</li>
 </ul>
-<p><img src="https://img.shields.io/badge/RAG-6F42C1?style=flat-square" alt="RAG"/></p>
+<p><img src="https://img.shields.io/badge/RAG-6F42C1?style=flat-square" alt="RAG"/> <img src="https://img.shields.io/badge/Vector%20Database-534AB7?style=flat-square" alt="Vector Database"/> <img src="https://img.shields.io/badge/GenAI-534AB7?style=flat-square" alt="GenAI"/></p>
 </details>
 <details>
 <summary><b>Local LLM Solution with Ollama</b></summary>
 <ul>
 <li>Built and deployed an end-to-end local RAG setup</li>
 </ul>
-<p><img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/> <img src="https://img.shields.io/badge/RAG-6F42C1?style=flat-square" alt="RAG"/></p>
+<p><img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/> <img src="https://img.shields.io/badge/RAG-6F42C1?style=flat-square" alt="RAG"/> <img src="https://img.shields.io/badge/LLM-534AB7?style=flat-square" alt="LLM"/></p>
 </details>
 <details>
 <summary><b>Agentic AI Application (Proof of Concept)</b></summary>
 <ul>
 <li>Designed and implemented an agentic AI driven application</li>
 </ul>
+<p><img src="https://img.shields.io/badge/Agentic%20AI-534AB7?style=flat-square" alt="Agentic AI"/></p>
 </details>
 <details>
 <summary><b>n8n Process Automation</b></summary>
 <ul>
 <li>Two automation use cases to streamline project processes</li>
 </ul>
-<p><img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/></p>
+<p><img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/> <img src="https://img.shields.io/badge/Workflow%20Automation-534AB7?style=flat-square" alt="Workflow Automation"/></p>
 </details>
 <hr />
 <h2>What I Work On</h2>
